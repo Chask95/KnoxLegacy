@@ -1,0 +1,441 @@
+module KnoxLegacy
+{
+    imports
+    {
+        Base
+    }
+
+    craftRecipe KL_AssembleTransformer
+    {
+        timedAction = Making,
+        time = 300,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:4;MetalWelding:2,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.WeldingMask] mode:keep,
+            item 1 [Base.BlowTorch] mode:keep,
+            item 4 [Base.ElectronicsScrap],
+            item 4 [Base.ElectricWire],
+            item 3 [Base.SheetMetal],
+            item 2 [KnoxLegacy.KL_GridControlRelay],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_HeavyDutyTransformer,
+        }
+    }
+
+    craftRecipe KL_FabricatePumpSeal
+    {
+        timedAction = Making,
+        time = 180,
+        category = Repair,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Mechanics:2,
+        inputs
+        {
+            item 1 [Base.Wrench] mode:keep flags[MayDegradeLight],
+            item 2 [Base.RubberBand],
+            item 2 [Base.DuctTape],
+            item 2 [Base.ScrapMetal],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_IndustrialPumpSeal,
+        }
+    }
+
+    craftRecipe KL_AssembleEnclaveTransceiver
+    {
+        timedAction = Making,
+        time = 240,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:3,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.RadioReceiver],
+            item 1 [Base.RadioTransmitter],
+            item 2 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.Battery],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_EnclaveRadioTransceiver,
+        }
+    }
+
+    craftRecipe KL_BuildGridControlRelay
+    {
+        timedAction = Making,
+        time = 200,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:3,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 3 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.ScrapMetal],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_GridControlRelay,
+        }
+    }
+
+    craftRecipe KL_BuildVoltageRegulator
+    {
+        timedAction = Making,
+        time = 240,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:4,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.Amplifier],
+            item 3 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.Aluminum],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_VoltageRegulator,
+        }
+    }
+
+    craftRecipe KL_AssembleFiltrationCore
+    {
+        timedAction = Making,
+        time = 200,
+        category = Repair,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Mechanics:2;MetalWelding:1,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 2 [Base.Charcoal],
+            item 2 [Base.RippedSheets],
+            item 1 [Base.MetalPipe],
+            item 1 [Base.DuctTape],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_WaterFiltrationCore,
+        }
+    }
+
+    craftRecipe KL_ForgeHighPressureImpeller
+    {
+        timedAction = Making,
+        time = 280,
+        category = Welding,
+        Tags = AnySurfaceCraft,
+        SkillRequired = MetalWelding:3;Mechanics:2,
+        inputs
+        {
+            item 1 [Base.WeldingMask] mode:keep,
+            item 1 [Base.Hammer] mode:keep flags[MayDegradeLight],
+            item 1 [Base.BlowTorch] mode:keep,
+            item 2 [Base.MetalBar],
+            item 2 [Base.SheetMetal],
+            item 2 [Base.ScrapMetal],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_HighPressureImpeller,
+        }
+    }
+
+    craftRecipe KL_AssemblePressureGauge
+    {
+        timedAction = Making,
+        time = 150,
+        category = Tools,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Mechanics:2;Electricity:1,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.ScrapMetal],
+            item 1 [Base.ElectronicsScrap],
+            item 1 [Base.ElectricWire],
+            item 1 [Base.Screws],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_PressureGaugeAssembly,
+        }
+    }
+
+    craftRecipe KL_BuildAcousticDecoy
+    {
+        timedAction = Making,
+        time = 200,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:2,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 3 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.Amplifier],
+            item 1 [Base.Battery],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_AcousticDecoyBeacon,
+        }
+    }
+
+    craftRecipe KL_CraftGeneratorBaffle
+    {
+        timedAction = Making,
+        time = 220,
+        category = Repair,
+        Tags = AnySurfaceCraft,
+        SkillRequired = MetalWelding:1,
+        inputs
+        {
+            item 1 [Base.Hammer] mode:keep flags[MayDegradeLight],
+            item 2 [Base.SheetMetal],
+            item 4 [Base.RippedSheets],
+            item 2 [Base.DuctTape],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_GeneratorBaffleKit,
+        }
+    }
+
+    craftRecipe KL_AssembleFuelBypass
+    {
+        timedAction = Making,
+        time = 190,
+        category = Vehicle,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Mechanics:2,
+        inputs
+        {
+            item 1 [Base.Wrench] mode:keep flags[MayDegradeLight],
+            item 1 [Base.MetalPipe],
+            item 2 [Base.DuctTape],
+            item 2 [Base.RubberBand],
+            item 2 [Base.ScrapMetal],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_FuelBypassKit,
+        }
+    }
+
+    craftRecipe KL_AssembleBreakerFuse
+    {
+        timedAction = Making,
+        time = 120,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:1,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 2 [Base.ElectronicsScrap],
+            item 1 [Base.ElectricWire],
+            item 1 [Base.Aluminum],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_BreakerFusePack,
+        }
+    }
+
+    craftRecipe KL_CraftSignalFlare
+    {
+        timedAction = Making,
+        time = 110,
+        category = Tools,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Mechanics:1,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.Matches],
+            item 1 [Base.ScrapMetal],
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_SignalFlarePack,
+        }
+    }
+
+    craftRecipe KL_CraftBaseJunctionBox
+    {
+        timedAction = Making,
+        time = 260,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:3;MetalWelding:1,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.WeldingMask] mode:keep,
+            item 1 [Base.BlowTorch] mode:keep,
+            item 3 [Base.ElectronicsScrap],
+            item 3 [Base.ElectricWire],
+            item 2 [Base.SheetMetal],
+            item 1 [KnoxLegacy.KL_GridControlRelay],
+            item 1 [KnoxLegacy.KL_ReinforcedConduit],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_BaseJunctionBox,
+        }
+    }
+
+    craftRecipe KL_CraftFloodlightTower
+    {
+        timedAction = Making,
+        time = 250,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:2;MetalWelding:2,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.WeldingMask] mode:keep,
+            item 1 [Base.BlowTorch] mode:keep,
+            item 2 [Base.MetalPipe],
+            item 2 [Base.SheetMetal],
+            item 3 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.Battery],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_FloodlightTowerKit,
+        }
+    }
+
+    craftRecipe KL_CraftPerimeterAlarm
+    {
+        timedAction = Making,
+        time = 210,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:2,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.RadioReceiver],
+            item 1 [Base.Amplifier],
+            item 3 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.Battery],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_PerimeterAlarmKit,
+        }
+    }
+
+    craftRecipe KL_CraftSupplyDropBeacon
+    {
+        timedAction = Making,
+        time = 240,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:3,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.RadioTransmitter],
+            item 1 [Base.RadioReceiver],
+            item 3 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.Aluminum],
+            item 1 [Base.Battery],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_SupplyDropBeacon,
+        }
+    }
+
+    craftRecipe KL_AssembleCompoundBlueprint
+    {
+        timedAction = Making,
+        time = 140,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:1,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 2 [Base.ElectronicsScrap],
+            item 1 [Base.ElectricWire],
+            item 1 [Base.DuctTape],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_CompoundBlueprint,
+        }
+    }
+
+    craftRecipe KL_CraftAutoTurret
+    {
+        timedAction = Making,
+        time = 320,
+        category = Electrical,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Electricity:4;MetalWelding:2,
+        inputs
+        {
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.WeldingMask] mode:keep,
+            item 1 [Base.BlowTorch] mode:keep,
+            item 1 [Base.MotionSensor],
+            item 2 [Base.MetalPipe],
+            item 2 [Base.SheetMetal],
+            item 4 [Base.ElectronicsScrap],
+            item 2 [Base.ElectricWire],
+            item 1 [Base.Battery],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_AutoTurretKit,
+        }
+    }
+
+    craftRecipe KL_CraftWaterPurifier
+    {
+        timedAction = Making,
+        time = 260,
+        category = Repair,
+        Tags = AnySurfaceCraft,
+        SkillRequired = Mechanics:3;Electricity:2,
+        inputs
+        {
+            item 1 [Base.Wrench] mode:keep flags[MayDegradeLight],
+            item 1 [Base.Screwdriver] mode:keep flags[MayDegradeLight],
+            item 1 [KnoxLegacy.KL_WaterFiltrationCore],
+            item 2 [Base.MetalPipe],
+            item 2 [Base.SheetMetal],
+            item 2 [Base.DuctTape],
+            item 2 [Base.ElectronicsScrap],
+            item 1 [Base.Aluminum],
+        }
+        outputs
+        {
+            item 1 KnoxLegacy.KL_WaterPurifierUnit,
+        }
+    }
+}

@@ -1,0 +1,261 @@
+module KnoxLegacy
+{
+    imports
+    {
+        Base
+    }
+
+    item KL_HeavyDutyTransformer
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Heavy Duty Transformer,
+        Icon = KL_HeavyDutyTransformer,
+        Weight = 8.0,
+        MetalValue = 45,
+        WorldStaticModel = CarBattery,
+    }
+
+    item KL_IndustrialPumpSeal
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        DisplayName = Industrial Water Pump Seal,
+        Icon = KL_IndustrialPumpSeal,
+        Weight = 1.2,
+        WorldStaticModel = GasmaskFilter,
+    }
+
+    item KL_EnclaveRadioTransceiver
+    {
+        DisplayCategory = Communications,
+        ItemType = base:normal,
+        DisplayName = Enclave Radio Transceiver,
+        Icon = KL_EnclaveRadioTransceiver,
+        Weight = 1.5,
+        WorldStaticModel = WalkieTalkieTactical,
+    }
+
+    item KL_GridControlRelay
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Grid Control Relay,
+        Icon = KL_GridControlRelay,
+        Weight = 1.8,
+        MetalValue = 18,
+        WorldStaticModel = ElectronicsScrap,
+    }
+
+    item KL_VoltageRegulator
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = High-Load Voltage Regulator,
+        Icon = KL_VoltageRegulator,
+        Weight = 2.0,
+        MetalValue = 22,
+        WorldStaticModel = CarBatteryCharger,
+    }
+
+    item KL_WaterFiltrationCore
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        DisplayName = Water Filtration Core,
+        Icon = KL_WaterFiltrationCore,
+        Weight = 2.5,
+        WorldStaticModel = RespiratorFilters,
+    }
+
+    item KL_ReinforcedConduit
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        DisplayName = Reinforced Utility Conduit,
+        Icon = KL_ReinforcedConduit,
+        Weight = 3.0,
+        MetalValue = 25,
+        WorldStaticModel = LeadPipe,
+    }
+
+    item KL_IndustrialPipeClamp
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        DisplayName = Industrial Pipe Clamp,
+        Icon = KL_IndustrialPipeClamp,
+        Weight = 1.0,
+        MetalValue = 12,
+        WorldStaticModel = PipeWrench,
+    }
+
+    item KL_HighPressureImpeller
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        DisplayName = High-Pressure Pump Impeller,
+        Icon = KL_HighPressureImpeller,
+        Weight = 3.5,
+        MetalValue = 35,
+        WorldStaticModel = EngineParts,
+    }
+
+    item KL_PressureGaugeAssembly
+    {
+        DisplayCategory = Tool,
+        ItemType = base:normal,
+        DisplayName = Pressure Gauge Assembly,
+        Icon = KL_PressureGaugeAssembly,
+        Weight = 0.8,
+        MetalValue = 8,
+        WorldStaticModel = AlarmClock,
+    }
+
+    item KL_SubstationSchematic
+    {
+        DisplayCategory = Literature,
+        ItemType = base:literature,
+        DisplayName = Substation Wiring Schematic,
+        Icon = KL_SubstationSchematic,
+        Weight = 0.2,
+        WorldStaticModel = Map,
+    }
+
+    item KL_PumpStationManual
+    {
+        DisplayCategory = Literature,
+        ItemType = base:literature,
+        DisplayName = Pumping Station Service Manual,
+        Icon = KL_PumpStationManual,
+        Weight = 0.3,
+        WorldStaticModel = Book,
+    }
+
+    item KL_AcousticDecoyBeacon
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Acoustic Decoy Beacon,
+        Icon = KL_AcousticDecoyBeacon,
+        Weight = 2.2,
+        WorldStaticModel = NoiseMakerSensor,
+    }
+
+    item KL_GeneratorBaffleKit
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        DisplayName = Generator Sound Baffle Kit,
+        Icon = KL_GeneratorBaffleKit,
+        Weight = 4.0,
+        MetalValue = 18,
+        WorldStaticModel = Muffler,
+    }
+
+    item KL_FuelBypassKit
+    {
+        DisplayCategory = VehicleMaintenance,
+        ItemType = base:normal,
+        DisplayName = Emergency Fuel Bypass Kit,
+        Icon = KL_FuelBypassKit,
+        Weight = 3.2,
+        WorldStaticModel = GasCan_Ground,
+    }
+
+    item KL_BreakerFusePack
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Breaker Fuse Pack,
+        Icon = KL_BreakerFusePack,
+        Weight = 0.6,
+        WorldStaticModel = Battery,
+    }
+
+    item KL_SignalFlarePack
+    {
+        DisplayCategory = Material,
+        ItemType = base:normal,
+        DisplayName = Signal Flare Pack,
+        Icon = KL_SignalFlarePack,
+        Weight = 0.5,
+        WorldStaticModel = SmokeBomb,
+    }
+
+    item KL_BaseJunctionBox
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Base Grid Junction Box,
+        Icon = KL_BaseJunctionBox,
+        Weight = 4.5,
+        MetalValue = 30,
+        WorldStaticModel = CarBattery,
+    }
+
+    item KL_FloodlightTowerKit
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Perimeter Floodlight Tower Kit,
+        Icon = KL_FloodlightTowerKit,
+        Weight = 5.0,
+        MetalValue = 35,
+        WorldStaticModel = HandTorchGround,
+    }
+
+    item KL_PerimeterAlarmKit
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Perimeter Alarm Sensor Kit,
+        Icon = KL_PerimeterAlarmKit,
+        Weight = 2.4,
+        MetalValue = 16,
+        WorldStaticModel = WalkieTalkieTactical,
+    }
+
+    item KL_SupplyDropBeacon
+    {
+        DisplayCategory = Communications,
+        ItemType = base:normal,
+        DisplayName = Enclave Supply Drop Beacon,
+        Icon = KL_SupplyDropBeacon,
+        Weight = 2.8,
+        MetalValue = 20,
+        WorldStaticModel = WalkieTalkieTactical,
+    }
+
+    item KL_CompoundBlueprint
+    {
+        DisplayCategory = Literature,
+        ItemType = base:literature,
+        DisplayName = Compound Grid Blueprint,
+        Icon = KL_CompoundBlueprint,
+        Weight = 0.2,
+        WorldStaticModel = Map,
+    }
+
+    item KL_AutoTurretKit
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        DisplayName = Automated Perimeter Turret Kit,
+        Icon = KL_AutoTurretKit,
+        Weight = 6.5,
+        MetalValue = 40,
+        WorldStaticModel = CarBattery,
+    }
+
+    item KL_WaterPurifierUnit
+    {
+        DisplayCategory = Tool,
+        ItemType = base:normal,
+        DisplayName = Grid Water Purifier Unit,
+        Icon = KL_WaterPurifierUnit,
+        Weight = 5.0,
+        MetalValue = 28,
+        WorldStaticModel = PropaneTank,
+    }
+}

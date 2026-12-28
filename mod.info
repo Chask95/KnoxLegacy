@@ -1,0 +1,7 @@
+name=Knox Legacy: Living Infrastructure & Enclaves
+id=KnoxLegacy
+author=KnoxLegacyDev
+modversion=2.2.0
+versionMin=42.0
+poster=poster.png
+description=Connected Knox Country grid overhaul with living human survivor enclaves, Faction Relationship Matrix, Single-Companion system ([E] to talk, live health bar, scarce finite ammo & reloads), mortal NPC combat, dual-mode M&K + Gamepad UI, procedural fortified camps, endgame base-grid compounds (junction boxes, floodlight towers, perimeter alarms, automated turrets, water purifiers, supply drop beacons, Tiers I-IV), extraction bridge campaign, dynamic world visual states, 64x64 industrial item icons, 94.6 MHz radio bulletins, horde heat-map waves, live 2D tactical map, and full in-game debug suite.

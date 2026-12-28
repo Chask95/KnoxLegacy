@@ -1,0 +1,22 @@
+{
+  "Recipe_KL_AssembleTransformer": "Assemble Heavy Duty Transformer",
+  "Recipe_KL_FabricatePumpSeal": "Fabricate Industrial Pump Seal",
+  "Recipe_KL_AssembleEnclaveTransceiver": "Assemble Enclave Radio Transceiver",
+  "Recipe_KL_BuildGridControlRelay": "Build Grid Control Relay",
+  "Recipe_KL_BuildVoltageRegulator": "Build Voltage Regulator",
+  "Recipe_KL_AssembleFiltrationCore": "Assemble Water Filtration Core",
+  "Recipe_KL_ForgeHighPressureImpeller": "Forge High-Pressure Impeller",
+  "Recipe_KL_AssemblePressureGauge": "Assemble Pressure Gauge",
+  "Recipe_KL_BuildAcousticDecoy": "Build Acoustic Decoy Beacon",
+  "Recipe_KL_CraftGeneratorBaffle": "Craft Generator Sound Baffle Kit",
+  "Recipe_KL_AssembleFuelBypass": "Assemble Emergency Fuel Bypass Kit",
+  "Recipe_KL_AssembleBreakerFuse": "Assemble Breaker Fuse Pack",
+  "Recipe_KL_CraftSignalFlare": "Craft Signal Flare Pack",
+  "Recipe_KL_CraftBaseJunctionBox": "Craft Base Grid Junction Box",
+  "Recipe_KL_CraftFloodlightTower": "Craft Perimeter Floodlight Tower Kit",
+  "Recipe_KL_CraftPerimeterAlarm": "Craft Perimeter Alarm Sensor Kit",
+  "Recipe_KL_CraftSupplyDropBeacon": "Craft Enclave Supply Drop Beacon",
+  "Recipe_KL_AssembleCompoundBlueprint": "Assemble Compound Grid Blueprint",
+  "Recipe_KL_CraftAutoTurret": "Craft Automated Perimeter Turret Kit",
+  "Recipe_KL_CraftWaterPurifier": "Craft Grid Water Purifier Unit"
+}

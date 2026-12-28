@@ -1,0 +1,147 @@
+VERSION = 1,
+
+option KnoxLegacy.KL_EnclaveFrequency
+{
+    type = enum,
+    numValues = 4,
+    default = 3,
+    page = KL_KnoxLegacy,
+    translation = KL_EnclaveFrequency,
+}
+
+option KnoxLegacy.KL_MaxActiveEnclaves
+{
+    type = integer,
+    min = 1,
+    max = 24,
+    default = 8,
+    page = KL_KnoxLegacy,
+    translation = KL_MaxActiveEnclaves,
+}
+
+option KnoxLegacy.KL_AIAggressiveness
+{
+    type = double,
+    min = 0.2,
+    max = 2.5,
+    default = 1.0,
+    page = KL_KnoxLegacy,
+    translation = KL_AIAggressiveness,
+}
+
+option KnoxLegacy.KL_EnableInferenceBridge
+{
+    type = boolean,
+    default = false,
+    page = KL_KnoxLegacy,
+    translation = KL_EnableInferenceBridge,
+}
+
+option KnoxLegacy.KL_RepairDifficulty
+{
+    type = enum,
+    numValues = 3,
+    default = 2,
+    page = KL_KnoxLegacy,
+    translation = KL_RepairDifficulty,
+}
+
+option KnoxLegacy.KL_GridWearMultiplier
+{
+    type = double,
+    min = 0.0,
+    max = 3.0,
+    default = 1.0,
+    page = KL_KnoxLegacy,
+    translation = KL_GridWearMultiplier,
+}
+
+option KnoxLegacy.KL_HordeIntensity
+{
+    type = double,
+    min = 0.0,
+    max = 3.0,
+    default = 1.0,
+    page = KL_KnoxLegacy,
+    translation = KL_HordeIntensity,
+}
+
+option KnoxLegacy.KL_HordeDecayRate
+{
+    type = double,
+    min = 0.01,
+    max = 0.50,
+    default = 0.12,
+    page = KL_KnoxLegacy,
+    translation = KL_HordeDecayRate,
+}
+
+option KnoxLegacy.KL_WeatherHordeFactor
+{
+    type = double,
+    min = 0.0,
+    max = 2.0,
+    default = 1.0,
+    page = KL_KnoxLegacy,
+    translation = KL_WeatherHordeFactor,
+}
+
+option KnoxLegacy.KL_AllowDebugMenu
+{
+    type = boolean,
+    default = false,
+    page = KL_KnoxLegacy,
+    translation = KL_AllowDebugMenu,
+}
+
+option KnoxLegacy.KL_VerboseLogging
+{
+    type = boolean,
+    default = false,
+    page = KL_KnoxLegacy,
+    translation = KL_VerboseLogging,
+}
+
+option KnoxLegacy.KL_EnableBrownouts
+{
+    type = boolean,
+    default = true,
+    page = KL_KnoxLegacy,
+    translation = KL_EnableBrownouts,
+}
+
+option KnoxLegacy.KL_EnableCaravans
+{
+    type = boolean,
+    default = true,
+    page = KL_KnoxLegacy,
+    translation = KL_EnableCaravans,
+}
+
+option KnoxLegacy.KL_DeadZoneDays
+{
+    type = integer,
+    min = 1,
+    max = 14,
+    default = 3,
+    page = KL_KnoxLegacy,
+    translation = KL_DeadZoneDays,
+}
+
+option KnoxLegacy.KL_LethalNpcCombat
+{
+    type = boolean,
+    default = true,
+    page = KL_KnoxLegacy,
+    translation = KL_LethalNpcCombat,
+}
+
+option KnoxLegacy.KL_NpcAmmoScarcity
+{
+    type = double,
+    min = 0.25,
+    max = 3.0,
+    default = 1.0,
+    page = KL_KnoxLegacy,
+    translation = KL_NpcAmmoScarcity,
+}

@@ -1,0 +1,16 @@
+IG_UI_EN = {
+    IGUI_KL_PowerOnline = "Sector Power Online",
+    IGUI_KL_PowerOffline = "Sector Power Offline",
+    IGUI_KL_WaterOnline = "Sector Water Online",
+    IGUI_KL_WaterOffline = "Sector Water Offline",
+    IGUI_KL_RepairComplete = "Utility repair completed.",
+    IGUI_KL_RepairBlocked = "Missing skills or materials for this repair stage.",
+    IGUI_KL_EnclaveSpawned = "New survivor enclave established nearby.",
+    IGUI_KL_HordeDriftAlert = "Horde heat signature rising in this sector.",
+    IGUI_KL_NodeDeployed = "Compound base grid node deployed.",
+    IGUI_KL_PerimeterAlert = "Perimeter sensor triggered by nearby threat activity.",
+    IGUI_KL_SupplyDropDelivered = "Enclave supply drop delivered.",
+    IGUI_KL_CompoundBastion = "Compound upgraded to Knox Bastion tier.",
+    IGUI_KL_TurretLowAmmo = "Automated turret running low on ammunition.",
+    IGUI_KL_WaterPurified = "Purified water drawn and containers sanitized.",
+}
